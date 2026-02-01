@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prevenção de Lesões no Jiu-Jitsu | Treine com Segurança e Constância</title>
+  <meta name="description" content="Plano de prevenção de lesões e mobilidade para praticantes de Jiu-Jitsu que treinam sério. Mais segurança, menos pausas forçadas." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --bg-soft: #141414;
+      --card: #1b1b1b;
+      --text: #f5f5f5;
+      --muted: #b5b5b5;
+      --amber: #ffb703;
+      --yellow: #ffd60a;
+      --border: #2a2a2a;
+      --radius: 10px;
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+    }
+
+    h2 {
+      font-size: 1.7rem;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      color: var(--yellow);
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    section {
+      padding: 56px 16px;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(180deg, #000000 0%, #0b0b0b 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+    }
+
+    .highlight {
+      color: var(--amber);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 14px 24px;
+      background: linear-gradient(135deg, var(--amber), var(--yellow));
+      color: #000;
+      border-radius: var(--radius);
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 8px 24px rgba(255, 183, 3, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(255, 214, 10, 0.35);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+      box-shadow: 0 6px 18px rgba(255, 183, 3, 0.25);
+    }
+
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .placeholder-img {
+      width: 100%;
+      border-radius: var(--radius);
+      background: #2a2a2a;
+      aspect-ratio: 16/9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    .price-box {
+      background: linear-gradient(180deg, #111 0%, #000 100%);
+      border: 2px solid var(--amber);
+      border-radius: var(--radius);
+      padding: 32px;
+      text-align: center;
+      box-shadow: 0 0 0 4px rgba(255,183,3,0.08);
+    }
+
+    .price {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--yellow);
+      margin: 16px 0;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 420px;
+    }
+
+    input[type="email"] {
+      min-height: 48px;
+      padding: 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: #000;
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    input::placeholder {
+      color: #777;
+    }
+
+    footer {
+      background: #000;
+      border-top: 1px solid var(--border);
+      padding: 32px 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (min-width: 768px) {
+      h1 {
+        font-size: 2.8rem;
+      }
+
+      h2 {
+        font-size: 2.1rem;
+      }
+
+      .hero {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .hero-text {
+        flex: 1;
+      }
+
+      .hero-media {
+        flex: 1;
+      }
+
+      .grid {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .grid > .card {
+        flex: 1 1 calc(50% - 24px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <section class="container hero">
+    <div class="hero-text">
+      <h1>Treine Jiu-Jitsu <span class="highlight">sem colocar seu corpo, seu trabalho e seu futuro em risco</span></h1>
+      <p>
+        Um plano de prevenção e mobilidade feito para quem trata o Jiu-Jitsu como
+        um <strong>hobby muito sério</strong> — e não pode se dar ao luxo de ficar meses parado
+        por lesão.
+      </p>
+      <a href="#cta" class="btn-primary">Começar a treinar com segurança</a>
+    </div>
+    <div class="hero-media">
+      <div class="placeholder-img">[Imagem ilustrativa]</div>
+    </div>
+  </section>
+</header>
+
+<main>
+  <!-- 2. Benefícios -->
+  <section>
+    <div class="container">
+      <h2>O que você ganha com este plano</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Menos dor, mais tranquilidade</h3>
+          <ul>
+            <li>Menos incômodo em ombros, coluna e quadril</li>
+            <li>Corpo mais preparado para a carga do tatame</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Redução real de riscos</h3>
+          <ul>
+            <li>Menos chances de cirurgias e meses de fisioterapia</li>
+            <li>Menos pausas forçadas por lesão</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Constância ao longo dos anos</h3>
+          <ul>
+            <li>Treinar 3–5x por semana com mais segurança</li>
+            <li>Evoluir no Jiu-Jitsu sem sacrificar o corpo</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Prevenção inteligente</h3>
+          <ul>
+            <li>Feito para quem trabalha e tem família</li>
+            <li>Treinos curtos e objetivos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Prova social -->
+  <section style="background:var(--bg-soft);">
+    <div class="container">
+      <h2>Usado por praticantes como você</h2>
+      <div class="grid">
+        <div class="card">
+          <p>
+            “Treino depois do trabalho e já estava pensando em parar por causa do ombro.
+            Hoje treino com muito mais segurança.”
+          </p>
+          <p><strong>Faixa azul, 36 anos</strong></p>
+        </div>
+        <div class="card">
+          <p>
+            “Não queria virar estatística de cirurgia. O plano é simples,
+            direto e funciona.”
+          </p>
+          <p><strong>Faixa roxa, 42 anos</strong></p>
+        </div>
+        <div class="card">
+          <p>
+            Mais de <strong>1.200 praticantes amadores</strong> aplicando rotinas semanais
+            de prevenção no BJJ.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Como funciona -->
+  <section>
+    <div class="container">
+      <h2>Como funciona na prática</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Planilha organizada</h3>
+          <p>Você sabe exatamente o que fazer em cada semana, sem adivinhação.</p>
+        </div>
+        <div class="card">
+          <h3>Treinos guiados</h3>
+          <p>Vídeos de 15–30 minutos, focados em mobilidade e fortalecimento funcional.</p>
+        </div>
+        <div class="card">
+          <h3>Encaixa na rotina</h3>
+          <p>Funciona mesmo para quem trabalha o dia inteiro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Diferenciais -->
+  <section style="background:var(--bg-soft);">
+    <div class="container">
+      <h2>Por que este plano é diferente</h2>
+      <div class="grid">
+        <div class="card">Específico para BJJ amador</div>
+        <div class="card">Foco em longevidade, não em performance extrema</div>
+        <div class="card">Prevenção antes da dor virar lesão</div>
+        <div class="card">Sem promessas médicas irreais</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Preço -->
+  <section>
+    <div class="container">
+      <h2>Invista no seu corpo hoje</h2>
+      <div class="price-box">
+        <h3>Plano de Prevenção BJJ</h3>
+        <div class="price">R$ 197</div>
+        <p>Acesso completo à planilha e aos treinos em vídeo.</p>
+        <a href="#cta" class="btn-primary">Acessar o plano de prevenção</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section style="background:var(--bg-soft);">
+    <div class="container">
+      <h2>Dúvidas comuns</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Isso substitui médico ou fisioterapeuta?</h3>
+          <p>Não. É um plano preventivo e educacional.</p>
+        </div>
+        <div class="card">
+          <h3>Serve para quem compete?</h3>
+          <p>Sim, desde que não esteja lesionado.</p>
+        </div>
+        <div class="card">
+          <h3>Quanto tempo por semana?</h3>
+          <p>De 30 a 90 minutos no total.</p>
+        </div>
+        <div class="card">
+          <h3>Preciso de equipamentos?</h3>
+          <p>Não. Tudo pensado para casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Garantia -->
+  <section>
+    <div class="container">
+      <h2>Garantia de 7 dias</h2>
+      <p>
+        Se não fizer sentido para você, devolvemos seu investimento.
+        Sem complicações.
+      </p>
+    </div>
+  </section>
+
+  <!-- 9. CTA -->
+  <section id="cta" style="background:var(--bg-soft);">
+    <div class="container">
+      <h2>Comece agora</h2>
+      <p>Cuide do seu corpo antes que ele te obrigue a parar.</p>
+      <form>
+        <input type="email" placeholder="Seu melhor e-mail" required />
+        <button type="submit" class="btn-primary">Começar a treinar com segurança</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 10. CTA final -->
+  <section>
+    <div class="container">
+      <h2>Mais tempo no tatame. Menos medo de lesão.</h2>
+      <p>
+        Prevenção é o caminho mais inteligente para quem quer chegar longe no Jiu-Jitsu.
+      </p>
+      <a href="#cta" class="btn-primary">Acessar o plano de prevenção</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 — Todos os direitos reservados.</p>
+    <p>Este produto não substitui acompanhamento médico ou fisioterapêutico.</p>
+  </div>
+</footer>
+</body>
+</html>
